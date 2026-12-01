@@ -47,6 +47,15 @@ RewriteRule ^index(?:\.html)?/$ / [R=301,L,NC]
 RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
 RewriteRule ^(.+)\.html/$ /$1/ [R=301,L,NC]
 
+# Şehir sayfası görselleri yenilendi (2026-12-01): eski görsel adresleri yenilerine
+# (görsel aramadaki sıralar korunsun diye kalıcı tutulmalı, silmeyin)
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-antalya\.tCmqllIF\.webp$ /_astro/filipinli-cocuk-bakicisi-antalya.DHWesv4F.webp [R=301,L]
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-antalya\.tCmqllIF_prLQm\.jpg$ /_astro/filipinli-cocuk-bakicisi-antalya.DHWesv4F_256NyE.jpg [R=301,L]
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-istanbul\.DwgThhpI\.webp$ /_astro/filipinli-cocuk-bakicisi-istanbul.CoBbpvJr.webp [R=301,L]
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-istanbul\.DwgThhpI_Z1Ho1sH\.jpg$ /_astro/filipinli-cocuk-bakicisi-istanbul.CoBbpvJr_ZNrkXk.jpg [R=301,L]
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-izmir\.CMRhzwb-\.webp$ /_astro/filipinli-cocuk-bakicisi-izmir.B_AUUFDN.webp [R=301,L]
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-izmir\.CMRhzwb-_ZrtWhf\.jpg$ /_astro/filipinli-cocuk-bakicisi-izmir.B_AUUFDN_Z1AylpN.jpg [R=301,L]
+
 # -----------------------------------------------------------------------------
 # 3. TRAILING SLASH ENFORCEMENT (Astro default)
 #    Ensure all URLs end with / for consistent indexing
