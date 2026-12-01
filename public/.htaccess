@@ -64,6 +64,9 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !(.*)/$
 # .html URLs are handled by section 4 (otherwise /page.html -> /page.html/ 404)
 RewriteCond %{REQUEST_URI} !\.html$ [NC]
+# Missing files with an extension (deleted /_astro/ images, css, js...) should
+# return a plain 404, not 301 -> /file.webp/ -> 404 (Cloudflare caches that 301 for hours)
+RewriteCond %{REQUEST_URI} !\.[a-z0-9]{1,5}$ [NC]
 RewriteRule ^(.*)$ /$1/ [R=301,L]
 
 # -----------------------------------------------------------------------------
