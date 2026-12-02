@@ -55,6 +55,9 @@ RewriteRule ^_astro/filipinli-cocuk-bakicisi-istanbul\.DwgThhpI\.webp$ /_astro/f
 RewriteRule ^_astro/filipinli-cocuk-bakicisi-istanbul\.DwgThhpI_Z1Ho1sH\.jpg$ /_astro/filipinli-cocuk-bakicisi-istanbul.CoBbpvJr_ZNrkXk.jpg [R=301,L]
 RewriteRule ^_astro/filipinli-cocuk-bakicisi-izmir\.CMRhzwb-\.webp$ /_astro/filipinli-cocuk-bakicisi-izmir.B_AUUFDN.webp [R=301,L]
 RewriteRule ^_astro/filipinli-cocuk-bakicisi-izmir\.CMRhzwb-_ZrtWhf\.jpg$ /_astro/filipinli-cocuk-bakicisi-izmir.B_AUUFDN_Z1AylpN.jpg [R=301,L]
+# Ankara görseli yenilendi (2026-12-02)
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-ankara\.BCB72f7i\.webp$ /_astro/filipinli-cocuk-bakicisi-ankara.6oda5JqM.webp [R=301,L]
+RewriteRule ^_astro/filipinli-cocuk-bakicisi-ankara\.BCB72f7i_1azwqX\.jpg$ /_astro/filipinli-cocuk-bakicisi-ankara.6oda5JqM_BuyDS.jpg [R=301,L]
 
 # -----------------------------------------------------------------------------
 # 3. TRAILING SLASH ENFORCEMENT (Astro default)
